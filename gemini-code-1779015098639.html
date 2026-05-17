@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Earning Money | VIP</title>
+    <style>
+        /* CSS Settings */
+        :root {
+            --primary-glow: #00f2ff;
+            --secondary-glow: #7000ff;
+            --bg-dark: #0f0f1b;
+            --card-bg: rgba(255, 255, 255, 0.05);
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            background: var(--bg-dark);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Animation Background */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: radial-gradient(circle at 50% 50%, #1a1a2e, #0f0f1b);
+            z-index: -1;
+        }
+
+        /* Login Section */
+        #login-section {
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 0 20px rgba(0, 242, 255, 0.2);
+            backdrop-filter: blur(15px);
+            text-align: center;
+            width: 320px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        h2 { margin-bottom: 20px; text-transform: uppercase; letter-spacing: 2px; }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 10px;
+            border: none;
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            outline: none;
+            box-sizing: border-box;
+        }
+
+        .glow-btn {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 10px;
+            background: linear-gradient(45deg, var(--primary-glow), var(--secondary-glow));
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 0 15px var(--primary-glow);
+            text-transform: uppercase;
+            margin-top: 10px;
+        }
+
+        .glow-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 25px var(--secondary-glow);
+        }
+
+        /* Dashboard Section */
+        #dashboard {
+            display: none;
+            width: 90%;
+            max-width: 800px;
+            padding: 20px;
+            text-align: center;
+            animation: slideUp 0.8s ease-out;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .work-card {
+            background: var(--card-bg);
+            padding: 25px;
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: 0.4s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .work-card:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: var(--primary-glow);
+            transform: translateY(-10px);
+        }
+
+        .work-card h3 { color: var(--primary-glow); margin-bottom: 15px; }
+
+        .link-btn {
+            display: inline-block;
+            text-decoration: none;
+            padding: 10px 20px;
+            background: transparent;
+            border: 1px solid var(--primary-glow);
+            color: var(--primary-glow);
+            border-radius: 50px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .link-btn:hover {
+            background: var(--primary-glow);
+            color: #000;
+            box-shadow: 0 0 20px var(--primary-glow);
+        }
+
+        /* Animations */
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        @keyframes slideUp { from { transform: translateY(50px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+
+    </style>
+</head>
+<body>
+
+    <!-- Login Area -->
+    <div id="login-section">
+        <h2 style="color: var(--primary-glow);">VIP Access</h2>
+        <p>Enter Password to Continue</p>
+        <input type="password" id="passInput" placeholder="Password Deun...">
+        <button class="glow-btn" onclick="checkLogin()">Login Now</button>
+        <p id="error-msg" style="color: #ff4d4d; font-size: 12px; margin-top: 10px; display: none;">Wrong Password! Try again.</p>
+    </div>
+
+    <!-- Dashboard Area -->
+    <div id="dashboard">
+        <h1 style="text-shadow: 0 0 10px var(--primary-glow);">MY EARNING MONEY</h1>
+        <p>Premium Work Dashboard</p>
+        <hr style="border: 0.5px solid rgba(255,255,255,0.1);">
+
+        <div class="grid-container">
+            <!-- Work 1 -->
+            <div class="work-card">
+                <h3>TikTok Work</h3>
+                <p>Like & Follow Task</p>
+                <a href="https://tiktop-free.com/?ref=Dream%20Team%20Online%20Earning" target="_blank" class="link-btn">Start Work 1</a>
+            </div>
+
+            <!-- Work 2 -->
+            <div class="work-card">
+                <h3>YouTube Work</h3>
+                <p>Video Watching Task</p>
+                <a href="https://aviso.bz/" target="_blank" class="link-btn">Start Work 2</a>
+            </div>
+
+            <!-- Work 3 -->
+            <div class="work-card">
+                <h3>VK Surfing</h3>
+                <p>Social Media Task</p>
+                <a href="https://vkserfing.ru/?ref=551072026" target="_blank" class="link-btn">Start Work 3</a>
+            </div>
+
+            <!-- Work 4 -->
+            <div class="work-card">
+                <h3>Typing Job</h3>
+                <p>Captcha Typing Task</p>
+                <a href="https://2captcha.com/?from=26904877" target="_blank" class="link-btn">Start Work 4</a>
+            </div>
+        </div>
+        
+        <button onclick="location.reload()" style="margin-top: 40px; background: none; border: none; color: gray; cursor: pointer;">Logout</button>
+    </div>
+
+    <script>
+        function checkLogin() {
+            const pass = document.getElementById('passInput').value;
+            // Password verification
+            if (pass === "Akash148@") {
+                document.getElementById('login-section').style.display = 'none';
+                document.getElementById('dashboard').style.display = 'block';
+            } else {
+                const error = document.getElementById('error-msg');
+                error.style.display = 'block';
+                error.style.animation = 'shake 0.2s ease-in-out 2';
+            }
+        }
+    </script>
+</body>
+</html>
